@@ -10,7 +10,7 @@
   # Nheko
   nixpkgs.config.permittedInsecurePackages = [ "olm-3.2.16" ];
 
-  programs.zsh.enable = true;
+  programs.fish.enable = true;
 
   users.extraUsers.epoch = {
     description = "Adolph";
@@ -23,7 +23,7 @@
       "plugdev"
       "wheel"
     ];
-    shell = "${pkgs.zsh}/bin/zsh";
+    shell = pkgs.fish;
     packages = with pkgs; [
       brave
       btop
