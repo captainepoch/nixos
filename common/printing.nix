@@ -6,8 +6,6 @@
 }:
 
 {
-  environment.systemPackages = with pkgs; [ xsane ];
-
   services.avahi = {
     enable = true;
     nssmdns4 = true;

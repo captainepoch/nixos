@@ -24,8 +24,6 @@
     };
     loader.timeout = 5;
 
-    initrd.systemd.enable = true;
-
     tmp.cleanOnBoot = true;
   };
 }
