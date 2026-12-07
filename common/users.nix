@@ -10,7 +10,10 @@
   # Nheko
   nixpkgs.config.permittedInsecurePackages = [ "olm-3.2.16" ];
 
-  programs.fish.enable = true;
+  programs.bash = {
+    enable = true;
+    completion.enable = true;
+  };
 
   users.extraUsers.epoch = {
     description = "Adolph";
@@ -23,11 +26,12 @@
       "plugdev"
       "wheel"
     ];
-    shell = pkgs.fish;
+    shell = pkgs.bash;
     packages = with pkgs; [
       brave
       btop
       exiftool
+      fzf
       gopass
       isync
       librewolf

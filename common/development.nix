@@ -32,6 +32,7 @@
     direnv
     gcc_latest
     gdb
+    git
     gnumake
     go
     hunspell
@@ -41,6 +42,7 @@
     lldb
     nixfmt
     nix-direnv
+    shfmt
     ripgrep
 
     (python3.withPackages (
@@ -70,10 +72,12 @@
           golang.go
           llvm-vs-code-extensions.vscode-clangd
           mkhl.direnv
+          mkhl.shfmt
           ms-python.flake8
           ms-python.isort
           ms-python.python
-          #ms-vscode-remote.remote-containers
+          ms-vscode.cpptools
+          ms-vscode.cpptools-extension-pack
           samuelcolvin.jinjahtml
           twxs.cmake
           xaver.clang-format
@@ -82,8 +86,8 @@
           {
             name = "autopep8";
             publisher = "ms-python";
-            version = "2026.5.13011008";
-            sha256 = "sha256-cRwrlebS4Zihc9qSlOoZ+K0jdmvfPF42puKtnk5LswQ=";
+            version = "2026.7.13361004";
+            sha256 = "sha256-li+ZwYrxemoHf/5mY++n7GJgQO0caCda02EMojsdYfc=";
           }
           {
             name = "language-gettext";

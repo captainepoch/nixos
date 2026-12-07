@@ -12,7 +12,6 @@
     efibootmgr
     efitools
     efivar
-    git
     gnupg
     gparted
     man-pages
@@ -52,6 +51,16 @@
       "C.UTF-8/UTF-8"
       "es_ES.UTF-8/UTF-8"
       "en_US.UTF-8/UTF-8"
+    ];
+  };
+
+  # Set Chrony with Spanish servers for NTP
+  services.chrony = {
+    enable = true;
+
+    servers = [
+      "hora.roa.es"
+      "minuto.roa.es"
     ];
   };
 

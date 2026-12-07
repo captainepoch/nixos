@@ -7,8 +7,8 @@
 
 let
   tex = (
-    pkgs.texlive.combine {
-      inherit (pkgs.texlive)
+    pkgs.texliveSmall.withPackages (
+      ps: with ps; [
         amsmath
         capt-of
         dvisvgm
@@ -31,8 +31,8 @@ let
         tcolorbox
         tikzfill
         fontspec
-        ;
-    }
+      ]
+    )
   );
 
 in
